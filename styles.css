@@ -1,0 +1,489 @@
+@font-face {
+  font-family: "Carton Six";
+  src: url("fonts/CartonSix.ttf") format("truetype");
+}
+
+body {
+    margin: 0 20px 0 20px;
+    padding-inline: 24px;
+    font-family: 'Nunito', sans-serif;
+    background-color: #fafafa;
+}
+
+header {    
+    color: white;
+    padding: 24px;
+    height: 30em;
+}
+
+h1, p{
+    margin-block-start: 0px;
+    margin-block-end: 0px;
+    color: #191e58;
+}
+
+button {
+    color: black;
+    background-color: white;
+    border-width: 0px;
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+}
+
+/* **************************************************** */
+
+nav {
+    width: 100%;
+    height: 4em;
+    background: #4a529a ;
+    border-radius: 50px;
+    color: white;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.btn {
+    background-color: white;
+    color: #001c46;
+    margin-right: 2em;
+    padding-inline: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: whitesmoke;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding-left: 0;
+    padding: 1em;
+    padding-left: 2em;
+}
+
+li {
+    list-style: none;   
+    padding-left: 0;    
+    margin: 0;          
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* **************************************************** */
+
+/* HERO */
+
+.hero {
+    position: relative; 
+    background-image: url("images/fondo-hero.jpg");
+    background-size: cover;     
+    background-position: center;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background: #6732786f;
+    z-index: 1;
+}
+
+.hero > * {
+    position: relative;
+    z-index: 2;
+}
+
+.hero img {
+    width: auto;
+    height: 32em;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: "Carton Six", sans-serif;
+    letter-spacing: 10px;
+    font-size: 8em;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: white;
+    text-align: left;
+}
+
+.hero a {
+    padding: 10px;
+    padding-inline: 30px;
+    border-radius: 30px;
+    background: whitesmoke;
+    color: #001c46;
+}
+
+.hero a:hover {
+    background: rgb(230, 230, 230);
+    text-decoration: none;
+}
+
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .hero h1 {
+    font-size: 6em;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero img {
+    height: 90%;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .hero img {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 6em;
+    }
+  
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 6em;
+  }
+  
+  .hero p {
+    font-size: 16px;
+  }
+    
+  .hero img {
+    display: none;
+  }
+}
+
+.sinopsis {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4em;
+    margin-bottom: 4em;
+    background-color: rgb(241, 241, 241);
+    border-radius: 150px;
+}
+
+.sinopsis-content {
+    margin-left: 24px;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    padding-top: 20px;
+    padding-inline-start: 3em;
+    margin-right: 30px;
+}
+
+.sinopsis-content img {
+    width: 12em;
+    height: auto;
+    border-bottom-left-radius: 63px;
+}
+
+.sinopsis-text h1 {
+    font-size: xx-large;
+    color: #191e58;
+    margin-bottom: 18px;
+}
+
+.sinopsis-text p {
+    color: #3a3f53;
+    text-align: justify;
+}
+
+.border-image {
+    width: 45%;
+    height: 300px;
+    background-image: url("images/fondo-circulos.jpg");
+    background-size: cover;
+    background-position: center;
+    border-bottom-right-radius: 150px;
+    border-top-right-radius: 150px;
+
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+    .border-image {
+        width: 30%;
+    }
+
+    .sinopsis-content {
+        width: 60%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .border-image {
+        display: none;
+    }
+    
+    .sinopsis-content {
+        width: 100%;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .sinopsis-content img {
+        display: none;
+    }
+    .border-image {
+        display: none;
+    }
+    .sinopsis-content {
+        width: 100%;
+        padding: 4em;
+    }
+}
+
+
+/*  */
+
+#emociones h1{
+    text-align: center;
+    color: #191e58;
+    font-size: 2em;
+}
+
+.personajes-content {
+    margin-top: 2em;
+    margin-bottom: 4em;
+    display: grid;              
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 1rem;
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+    .personajes-content {            
+        grid-template-columns: repeat(3, 1fr); 
+
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .personajes-content {            
+        grid-template-columns: repeat(2, 1fr); 
+
+    }
+}
+
+@media (max-width: 600px) {
+  .personajes-content {            
+        grid-template-columns: repeat(1, 1fr); 
+
+    }
+}
+
+.card {
+    padding: 1.5em;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+.img-content {
+    width: 12em;
+    height: 12em;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.67em;
+    margin-bottom: 0.67em;
+}
+
+.card img {
+    width: 12em;
+    height: auto;
+    border-bottom-left-radius: 50em;
+    border-bottom-right-radius: 50em;
+}
+
+.card h1 {
+    font-size: 2.5em;
+}
+
+.card p {
+    text-align: center;
+}
+
+.alegria {
+    background: radial-gradient(circle, #fff4d7, #ffd157);
+}
+
+.alegria h1 {
+    color: #a4b068;
+}
+
+.alegria .img-content {
+    background-color: #ffeec1;
+}
+
+.alegria p {
+    color: #838c55;
+}
+
+.tristeza {
+    background: radial-gradient(circle, #a8deff, #3687b9);
+}
+
+.tristeza h1 {
+    color: #003a90;
+}
+
+.tristeza .img-content {
+    background-color: #9bd8ff;
+}
+
+.tristeza p {
+    color: #001c46;
+}
+
+.furia {
+    background: radial-gradient(circle, #ff9297, #ce272e);
+}
+
+.furia h1 {
+    color: #7a1913;
+}
+
+.furia .img-content {
+    background-color: #ffb5b9;
+}
+
+.furia p {
+    color: #4b0b07;
+}
+
+.miedo {
+    background: radial-gradient(circle, #d7ace1, #a04db4);
+}
+
+.miedo h1 {
+    color: #76008e;
+}
+
+.miedo .img-content {
+    background-color: #f7d3ff;
+}
+
+.miedo p {
+    color: #5c0643;
+}
+
+.desagrado {
+    background: radial-gradient(circle, #d0ffb6, #96b983);
+}
+
+.desagrado h1 {
+    color: #2f5c32;
+}
+
+.desagrado .img-content {
+    background-color: #ddffcb;
+}
+
+.desagrado p {
+    color: #19341b;
+}
+
+.moments {
+    margin-top: 2em;
+    margin-bottom: 4em;
+    display: grid;              
+    grid-template-columns: repeat(1, 1fr); 
+    gap: 1rem;
+    width: 100%;
+    height: auto;
+    background-color: rgb(247, 246, 246);
+    padding-bottom: 2em;
+    padding-top: 1em;
+}
+
+.moments h1, p {
+    text-align: center;
+}
+
+.moments p {
+    font-size: small;
+    color: dimgray;
+}
+
+.escenas {
+    display: grid;              
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 1rem; 
+    height: 15em;
+    padding-inline: 2em;
+}
+
+.escena-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+}
+
+.img-1 {
+    background-image: url("images/escena1.webp");
+}
+
+.img-2 {
+    background-image: url("images/escena2.png");
+}
+
+.img-3 {
+    background-image: url("images/escena3.jpg");
+}

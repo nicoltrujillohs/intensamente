@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intensamente</title>
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"> -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+        theme: {
+            extend: {
+            backgroundImage: {
+                'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+            }
+            }
+        }
+        }
+    </script> -->
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#hero">Encabezado</a></li>
+            <li><a href="#sinopsis">Riley</a></li>
+            <li><a href="#emociones">Emociones</a></li>
+        </ul>
+        <a href="#hero" class="btn">Empezar</a>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div>
+            <p>¡Bienvenidos al mundo de las emociones!</p>
+            <h1>Intensa<br>mente</h1>
+            <a href="#emociones" >Explora las emociones</a>
+        </div>
+        <img src="images/personajes.png"/>
+    </header>
+    
+    <main>
+        <section class="sinopsis" id="sinopsis">
+            <div class="sinopsis-content">
+                <img src="images/riley.png"/>
+                <div class="sinopsis-text">
+                    <h1>La historia de Riley</h1>
+                    <p>
+                        Riley es una niña de 11 años que enfrenta grandes cambios en su vida. 
+                        Dentro de su mente, cinco emociones guían su día a día: Alegría, Tristeza, 
+                        Furia, Miedo y Desagrado. Cada emoción tiene su propia voz y personalidad, y 
+                        juntas muestran cómo las emociones afectan nuestras decisiones y recuerdos.
+                    </p>
+                </div>
+            </div>
+            <div class="border-image"></div>
+        </section>
+        <section class="personajes" id="emociones">  
+            <h1>Conoce a las emociones de Riley</h1>          
+            <div class="personajes-content">
+                <div class="card alegria">
+                    <h1>Alegría</h1>
+                    <div class="img-content">
+                        <img src="images/alegria.png" />
+                    </div>
+                    <p>Siempre optimista, ilumina cada momento con energía y color.</p>
+                </div>
+                <!-- <div class="card tristeza">
+                    <h1>Tristeza</h1>
+                    <div class="img-content">
+                        <img src="images/tristeza.png" />
+                    </div>
+                    <p>A veces triste, pero esencial para valorar los momentos felices.</p>
+                </div>
+                <div class="card furia">
+                    <h1>Furia</h1>
+                    <div class="img-content">
+                        <img src="images/furia.png" />
+                    </div>
+                    <p>Explosiva y apasionada, no deja que nadie se salga con la suya.</p>
+                </div>
+                <div class="card miedo">
+                    <h1>Miedo</h1>
+                    <div class="img-content">
+                        <img src="images/miedo.png" />
+                    </div>
+                    <p>Cauteloso y preocupado, siempre alerta ante lo inesperado.</p>
+                </div>
+                <div class="card desagrado">
+                    <h1>Desagrado</h1>
+                    <div class="img-content">
+                        <img src="images/desagrado.png" />
+                    </div>
+                    <p>Crítica y elegante, asegura que Riley evite lo desagradable.</p>
+                </div> -->
+            </div>
+        </section>
+        <!-- <section>
+            <div class="grid grid-cols-4 gap-4 mb-5">
+                <div class="bg-gradient-radial from-[#ffbd95] to-[#ff924f] flex flex-col items-center px-4 py-12 gap-3 rounded-3xl cursor-pointer hover:scale-105 hover:shadow-lg hover:cursor-pointer transition-transform duration-300">
+                    <h1 class="text-4xl text-[#bc591c]">Ansiedad</h1>
+                    <div class="bg-[#ffc4a1] w-48 h-48 rounded-full">
+                        <img src="images/ansiedad.png" />
+                    </div>
+                    <p class="text-[#853605]">Siempre anticipando lo que puede salir mal, quiere tener todo bajo control.</p>
+                </div>
+                <div class="bg-gradient-radial from-[#a7fff7] to-[#41dccc] flex flex-col items-center px-4 py-12 gap-3 rounded-3xl cursor-pointer hover:scale-105 hover:shadow-lg hover:cursor-pointer transition-transform duration-300">
+                    <h1 class="text-4xl text-[#009f8f]">Envidia</h1>
+                    <div class="bg-[#adfff6] w-48 h-48 rounded-full">
+                        <img src="images/envidia.png" />
+                    </div>
+                    <p class="text-[#005950]">Desea lo que otros tienen y no soporta quedarse atrás.</p>
+                </div>
+                <div class="bg-gradient-radial from-[#d7d4ff] to-[#a6a1f1] flex flex-col items-center px-4 py-12 gap-3 rounded-3xl cursor-pointer hover:scale-105 hover:shadow-lg hover:cursor-pointer transition-transform duration-300">
+                    <h1 class="text-4xl text-[#373386]">Aburrimiento</h1>
+                    <div class="bg-[#d8d6ff] w-48 h-48 rounded-full">
+                        <img src="images/aburrimiento.png" class="rounded-b-full"/>
+                    </div>
+                    <p class="text-[#1e1974]">Apática y sin energía, lo ve todo con indiferencia.</p>
+                </div>
+                <div class="bg-gradient-radial from-[#ffcdee] to-[#f693d4] flex flex-col items-center px-4 py-12 gap-3 rounded-3xl cursor-pointer hover:scale-105 hover:shadow-lg hover:cursor-pointer transition-transform duration-300">
+                    <h1 class="text-4xl text-[#bd3f9f]">Vergüenza</h1>
+                    <div class="bg-[#ffcdee] w-48 h-48 rounded-full">
+                        <img src="images/verguenza.png" class="rounded-b-full"/>
+                    </div>
+                    <p class="text-[#8f1973]">Tímido y nervioso, se sonroja fácilmente y quiere pasar desapercibido.</p>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <footer>
+        <p>&copy; 2015 Disney - Pixar. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
